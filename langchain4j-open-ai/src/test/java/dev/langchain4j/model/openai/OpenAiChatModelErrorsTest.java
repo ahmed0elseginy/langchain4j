@@ -27,7 +27,7 @@ class OpenAiChatModelErrorsTest {
 
     private static final MockOpenai MOCK = new MockOpenai();
 
-    public static final Duration TIMEOUT = Duration.ofMillis(200);
+    public static final Duration TIMEOUT = Duration.ofMillis(300);
 
     ChatModel model = OpenAiChatModel.builder()
             .baseUrl(MOCK.baseUrl())
